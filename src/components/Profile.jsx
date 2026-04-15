@@ -1,4 +1,5 @@
 import React from 'react';
+import Pp from '../assets/Pp.png';
 
 const Profile = () => {
   return (
@@ -33,7 +34,7 @@ const Profile = () => {
         <div className="absolute inset-0 bg-gradient-to-tr from-cyan-400 to-fuchsia-500 rounded-full blur-xl opacity-40 group-hover:opacity-70 transition-opacity duration-500 animate-pulse"></div>
         <div className="relative w-48 h-48 md:w-72 md:h-72 rounded-full border-4 border-slate-800 shadow-xl overflow-hidden bg-slate-900 flex items-center justify-center">
           <img 
-            src="https://ui-avatars.com/api/?name=Fachri&background=0f172a&color=22d3ee&size=512&font-size=0.3" 
+            src={Pp} 
             alt="Foto Profil Fachri" 
             className="w-full h-full object-cover"
           />

@@ -3,9 +3,9 @@ import React from 'react';
 const Skills = () => {
   const skillsList = [
     "React.js", 
-    "JavaScript (ES6+)", 
+    "JavaScript", 
     "Tailwind CSS", 
-    "HTML5 & CSS3", 
+    "HTML & CSS", 
     "Git & GitHub",
     "Responsive Web Design"
   ];
